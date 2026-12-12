@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fit-Life | Spor Salonu</title>
+<style>
+:root{--red:#e50920;--black:#090909;--panel:#151515;--muted:#aaa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:#fff;font-family:Arial,Helvetica,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 6%;border-bottom:1px solid #292929;background:#080808;position:sticky;top:0;z-index:5}
+.logo{font-weight:900;font-size:clamp(23px,4vw,36px);font-style:italic;letter-spacing:-1px}.logo span{color:var(--red)}.sub{font-size:10px;letter-spacing:5px;color:#ddd}
+nav{display:flex;gap:24px}nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}nav a:hover{color:var(--red)}
+.hero{min-height:480px;display:flex;align-items:center;padding:65px 6%;background:linear-gradient(90deg,#050505 0%,rgba(5,5,5,.92) 42%,rgba(5,5,5,.4)),radial-gradient(ellipse at 80% 45%,#3b1115,#111 55%,#050505);position:relative;overflow:hidden}
+.hero:after{content:"FIT";position:absolute;right:4%;bottom:-40px;font-size:clamp(160px,30vw,400px);font-weight:900;font-style:italic;color:#ffffff08;pointer-events:none}
+.hero-content{max-width:650px;position:relative;z-index:1}.hero h1{font-size:clamp(35px,6vw,72px);line-height:1.03;margin:0 0 20px;text-transform:uppercase;font-style:italic}.hero h1 span{color:var(--red)}.hero p{font-size:18px;color:#ccc;max-width:480px;line-height:1.5}
+.btn{display:inline-block;background:var(--red);color:white;text-decoration:none;border:0;border-radius:40px;padding:15px 24px;font-weight:bold;margin-top:14px;cursor:pointer}.btn:hover{background:#ff2039}
+section{padding:55px 6%}.section-title{text-align:center;font-size:clamp(26px,4vw,40px);font-weight:900;font-style:italic;margin:0 0 35px}.section-title span{color:var(--red)}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:linear-gradient(145deg,#1a1a1a,#090909);border:1px solid #363636;border-radius:20px;padding:28px 20px;text-align:center;position:relative;transition:.2s}.card:hover{transform:translateY(-5px);border-color:var(--red)}.card.popular{border:2px solid var(--red);box-shadow:0 0 20px #e5092040}.tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--red);border-radius:30px;padding:8px 15px;font-size:13px;font-weight:bold;white-space:nowrap}.duration{font-size:23px;font-weight:bold;margin:10px}.price{font-size:clamp(28px,4vw,43px);font-weight:900;margin:15px 0}.card .btn{width:90%;max-width:230px}.outline{background:transparent;border:1px solid var(--red)}.features{display:grid;grid-template-columns:repeat(5,1fr);gap:15px;border-top:1px solid #333;border-bottom:1px solid #333;text-align:center}.feature{padding:22px 8px;color:#ddd}.feature b{display:block;color:white;margin-bottom:8px}.feature .ico{font-size:28px;margin-bottom:8px}
+.about{text-align:center;color:#ccc;max-width:800px;margin:auto;line-height:1.7}.about strong{color:white}
+.contact{background:#111;text-align:center}.contact p{color:#ccc}.contact a{color:#fff}.foot{text-align:center;padding:25px;color:#888;font-size:13px;border-top:1px solid #222}
+@media(max-width:800px){header{flex-wrap:wrap;gap:15px}nav{gap:12px;flex-wrap:wrap}nav a{font-size:12px}.prices{grid-template-columns:1fr;max-width:460px;margin:auto}.hero{min-height:420px}.features{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header><div><div class="logo">Fit-<span>Life</span></div><div class="sub">SPOR SALONU</div></div><nav><a href="#home">Ana Sayfa</a><a href="#prices">Üyelik</a><a href="#about">Hakkımızda</a><a href="#contact">İletişim</a></nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-content"><h1>Daha güçlü bir sen için<br><span>Fit-Life!</span></h1><p>Modern ekipmanlar, profesyonel destek ve daha sağlıklı bir yaşam için doğru adres.</p><a class="btn" href="#prices">Üyelik Paketlerini İncele →</a></div></section>
+<section id="prices"><h2 class="section-title">Üyelik <span>Paketleri</span></h2><div class="prices">
+<div class="card"><div class="duration">Aylık</div><div class="price">2.000 TL</div><a class="btn outline" href="#contact">Üye Ol →</a></div>
+<div class="card popular"><div class="tag">★ En Çok Tercih Edilen</div><div class="duration">3 Aylık</div><div class="price">5.000 TL</div><a class="btn" href="#contact">Üye Ol →</a></div>
+<div class="card"><div class="duration">6 Aylık</div><div class="price">10.000 TL</div><a class="btn outline" href="#contact">Üye Ol →</a></div>
+</div></section>
+<section class="features"><div class="feature"><div class="ico">🏋️</div><b>Modern Ekipmanlar</b></div><div class="feature"><div class="ico">🛡️</div><b>Güvenli Ortam</b></div><div class="feature"><div class="ico">👥</div><b>Profesyonel Destek</b></div><div class="feature"><div class="ico">♡</div><b>Sağlıklı Yaşam</b></div><div class="feature"><div class="ico">⏱</div><b>Esnek Çalışma</b></div></section>
+<section id="about"><h2 class="section-title">Fit-Life <span>Hakkında</span></h2><p class="about"><strong>Fit-Life</strong>, hedeflerine ulaşman için destekleyici bir spor ortamı sunmayı amaçlar. İster yeni başlıyor ol ister antrenman rutinini sürdür, sana uygun üyelik paketini seç ve hareketli yaşamına adım at.</p></section>
+<section class="contact" id="contact"><h2 class="section-title">Bize <span>Ulaş</span></h2><p>Üyelik ve salon hakkında bilgi almak için iletişim bilgilerini buraya ekleyebilirsin.</p><p><strong>Telefon / WhatsApp:</strong> <a href="tel:+905538840179" aria-label="Fit-Life telefon numarasını ara">+90 553 884 01 79</a> · <a href="https://wa.me/905538840179" target="_blank" rel="noopener">WhatsApp’tan yaz</a></p><p><strong>Adres:</strong> İzmir / Bergama, Maltepe Mahallesi, Atatürk Bulvarı No: 93B, Fit-Life Spor Merkezi</p></section>
+</main><footer class="foot">© 2026 Fit-Life Spor Salonu · Tüm hakları saklıdır.</footer>
+</body></html>
